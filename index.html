@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F5D879">
+  <meta name="description" content="Una Navidad para ti, mi niña hermosa. Un regalo interactivo hecho con amor para Dany.">
+  <title>Una Navidad para Dany ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="progress-bar" aria-hidden="true"><span id="progressFill"></span></div>
+
+  <header class="site-header">
+    <button class="mini-brand" type="button" data-go="0" aria-label="Volver al inicio">
+      <span class="brand-heart" aria-hidden="true">♡</span>
+      <span>PARA DANY</span>
+    </button>
+    <div class="header-right">
+      <button class="home-pill" id="homeButton" type="button" data-go="0" hidden>Inicio</button>
+      <div class="chapter-counter" id="chapterCounter" aria-live="polite">01 / 06</div>
+    </div>
+  </header>
+
+  <div class="fairy-lights" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span>
+  </div>
+
+  <main id="story">
+    <!-- CAPÍTULO 1: PORTADA -->
+    <section class="chapter active hero" data-chapter="0" aria-label="Portada">
+      <div class="hero-content">
+        <div class="top-ribbon">UN REGALITO DE NAVIDAD ✦</div>
+        <h1>Una Navidad<br><em>para Dany</em></h1>
+        <p class="hero-lead">Una Navidad para ti, mi niña hermosa.<br>Te amo tanto, Dany. Preparé algo que espero que te guste mucho, porque cada detalle tiene un poquito de nosotros.</p>
+        <div class="hero-cta-row">
+          <button class="next-button" type="button" data-next>Comenzar nuestro recorrido <span>♡</span></button>
+        </div>
+        <p class="microcopy">Desliza o avanza capítulo por capítulo · hecho con todo mi amor.</p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="tree-badge" aria-hidden="true">
+          <div class="mini-tree">
+            <i>★</i>
+            <span class="tier t1"></span>
+            <span class="tier t2"></span>
+            <span class="tier t3"></span>
+            <span class="trunk"></span>
+          </div>
+        </div>
+        <figure class="character-frame hero-frame">
+          <img src="./assets/personajes/pomp-macaroon-navidad.jpeg" alt="Pompompurin y Macaroon celebrando la Navidad junto al árbol y regalos">
+          <figcaption>Pompompurin &amp; Macaroon · dulce Navidad</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 2: NUESTRA HISTORIA -->
+    <section class="chapter story-chapter" data-chapter="1" aria-label="Nuestra historia">
+      <div class="chapter-inner">
+        <p class="chapter-tag">CAPÍTULO 02 · NUESTRA HISTORIA</p>
+        <h2>Cómo empezó<br><em>todo lo nuestro.</em></h2>
+
+        <div class="story-paper">
+          <div class="paper-stamp" aria-hidden="true">♡</div>
+          <p class="story-quote">Nunca imaginé que me enamoraría de ti, y mucho menos tú de mí. Todo esto ha pasado tan rápido que es algo tan lindo que me ha hecho sentir tan bien. Sé que al principio te caía mal, pero quise demostrarte que todo lo que pensabas de mí estaba mal. Yo siempre estaré ahí para ti.</p>
+          <div class="paper-divider" aria-hidden="true">✦ ♡ ✦</div>
+          <div class="paper-sign">Siempre para ti, Dany. <b>♡</b></div>
+        </div>
+
+        <div class="chapter-actions">
+          <button class="back-button" type="button" data-prev>← Volver</button>
+          <button class="next-button" type="button" data-next>Nuestros recuerdos <span>♡</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 3: NUESTROS RECUERDOS -->
+    <section class="chapter memories-chapter" data-chapter="2" aria-label="Nuestros recuerdos">
+      <div class="chapter-inner wide">
+        <p class="chapter-tag">CAPÍTULO 03 · NUESTROS RECUERDOS</p>
+        <h2>Pequeños momentos<br><em>que guardo en el corazón.</em></h2>
+
+        <div class="memories-intro-box">
+          <p>Cada momento que he pasado contigo se ha convertido en algo muy especial para mí. Hay momentos que parecen pequeños, pero para mí significan mucho. Tu simple presencia me hace sentir feliz; mientras estás tú, siento una calidez tan linda.</p>
+          <p>Quiero guardar cada momento lindo en una foto, como todas las que nos hemos sacado, porque cada una es una partecita de nuestra historia y de todo lo bonito que tenemos por vivir.</p>
+        </div>
+
+        <figure class="character-banner">
+          <div class="banner-snow" aria-hidden="true">❄ ✦ ♡ ✦ ❄</div>
+          <img src="./assets/personajes/pomp-macaroon-corazones.png" alt="Pompompurin y Macaroon abrazaditos con corazones">
+          <figcaption>Tú y yo, guardando cada pedacito lindo juntos ♡</figcaption>
+        </figure>
+
+        <div class="memory-grid">
+          <button class="memory-card tilt-left" type="button"
+            data-photo="./assets/fotos/recuerdo-01.webp"
+            data-title="Un ratito que guardaría mil veces"
+            data-copy="Me gusta esta foto porque tiene algo que quiero conservar: estar cerquita de ti, compartir el momento y sentir que no necesito nada más para estar feliz.">
+            <span class="memory-number">RECUERDO Nº 01</span>
+            <span class="memory-img-wrap">
+              <img src="./assets/fotos/recuerdo-01.webp" alt="Los dos juntos sonriendo al aire libre y tomados de la mano" loading="lazy">
+            </span>
+            <span class="memory-caption">Un ratito que guardaría mil veces <b>♡</b></span>
+          </button>
+
+          <button class="memory-card tilt-right" type="button"
+            data-photo="./assets/fotos/recuerdo-02.webp"
+            data-title="Así se ve mi felicidad"
+            data-copy="Entre filtros, besitos y tonteras nuestras, me encanta que podamos ser así: espontáneos, cariñosos y felices de compartir cualquier momento.">
+            <span class="memory-number">RECUERDO Nº 02</span>
+            <span class="memory-img-wrap">
+              <img src="./assets/fotos/recuerdo-02.webp" alt="Selfie cariñosa de los dos juntos" loading="lazy">
+            </span>
+            <span class="memory-caption">Así se ve mi felicidad <b>♡</b></span>
+          </button>
+
+          <button class="memory-card tilt-left-soft" type="button"
+            data-photo="./assets/fotos/recuerdo-03.webp"
+            data-title="Tus ojitos"
+            data-copy="Ver tus ojitos me hace sentir cómodo. ¿Cómo no amarte, si al verte solo puedo anhelarte?">
+            <span class="memory-number">RECUERDO Nº 03</span>
+            <span class="memory-img-wrap">
+              <img src="./assets/fotos/recuerdo-03.webp" alt="Selfie tierna con filtro de osito mostrando tus ojitos" loading="lazy">
+            </span>
+            <span class="memory-caption">Ver tus ojitos me hace sentir cómodo <b>♡</b></span>
+          </button>
+
+          <button class="memory-card tilt-right-soft" type="button"
+            data-photo="./assets/fotos/recuerdo-04.webp"
+            data-title="Cada foto contigo"
+            data-copy="Jamás me han gustado tanto las fotos. Contigo las adoro. Sacarme fotos a tu lado me hace ser muy feliz.">
+            <span class="memory-number">RECUERDO Nº 04</span>
+            <span class="memory-img-wrap">
+              <img src="./assets/fotos/recuerdo-04.webp" alt="Selfie divertida y feliz de los dos" loading="lazy">
+            </span>
+            <span class="memory-caption">Sacarme fotos a tu lado me hace feliz <b>♡</b></span>
+          </button>
+        </div>
+        <p class="tap-hint">Pulsa cualquier fotografía para verla más grande y leer su dedicatoria.</p>
+
+        <div class="anecdote-card">
+          <div class="anecdote-tag">UN RECUERDO INOLVIDABLE</div>
+          <p>Cómo olvidar aquella salida al cine, donde casi te doy un beso. Estoy tan arrepentido de no haberte dado aquel beso que tanto deseaba.</p>
+          <p>Y también los bailes que hicimos en la Isla Cautín. Aquellos momentos y recuerdos son de lo más lindo de mi vida. Eres la mejor, mi niña.</p>
+        </div>
+
+        <div class="gifts-section">
+          <p class="gifts-tag">TRES REGALITOS PARA TI</p>
+          <h3>Abre cada regalo para descubrir un mensaje</h3>
+          <div class="gifts-grid">
+            <div class="gift-item">
+              <button class="gift-box gift-rose" type="button" data-gift="0" aria-expanded="false" aria-controls="giftMsg0">
+                <span class="gift-lid"></span>
+                <span class="gift-body">
+                  <span class="gift-ribbon-v"></span>
+                  <span class="gift-ribbon-h"></span>
+                </span>
+                <span class="gift-label">Regalo 1</span>
+                <span class="gift-subtitle">Lo que amo de ti</span>
+              </button>
+              <div class="gift-message" id="giftMsg0" hidden>
+                <strong>Lo que amo de ella</strong>
+                <p>Amo tus ojitos y tu pelo, aunque también amo tu pancita, mi papita linda. 💗</p>
+              </div>
+            </div>
+
+            <div class="gift-item">
+              <button class="gift-box gift-gold" type="button" data-gift="1" aria-expanded="false" aria-controls="giftMsg1">
+                <span class="gift-lid"></span>
+                <span class="gift-body">
+                  <span class="gift-ribbon-v"></span>
+                  <span class="gift-ribbon-h"></span>
+                </span>
+                <span class="gift-label">Regalo 2</span>
+                <span class="gift-subtitle">Pequeños momentos</span>
+              </button>
+              <div class="gift-message" id="giftMsg1" hidden>
+                <strong>Nuestros pequeños momentos</strong>
+                <p>Amo sonreír siempre a tu lado y molestarnos lamiéndonos nuestras caritas. Son esas pequeñas cositas las que hacen que estar contigo sea tan lindo.</p>
+              </div>
+            </div>
+
+            <div class="gift-item">
+              <button class="gift-box gift-sage" type="button" data-gift="2" aria-expanded="false" aria-controls="giftMsg2">
+                <span class="gift-lid"></span>
+                <span class="gift-body">
+                  <span class="gift-ribbon-v"></span>
+                  <span class="gift-ribbon-h"></span>
+                </span>
+                <span class="gift-label">Regalo 3</span>
+                <span class="gift-subtitle">Nuestro futuro</span>
+              </button>
+              <div class="gift-message" id="giftMsg2" hidden>
+                <strong>Nuestro futuro</strong>
+                <p>Deseo construir una familia junto a ti. Quiero seguir compartiendo mi vida contigo y cumplir muchos sueños a tu lado. ❤️</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chapter-actions">
+          <button class="back-button" type="button" data-prev>← Volver</button>
+          <button class="next-button" type="button" data-next>Nuestras películas <span>♡</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 4: NUESTRAS PELÍCULAS (BASE LISTA PARA PULIR) -->
+    <section class="chapter movies-chapter" data-chapter="3" aria-label="Nuestras películas">
+      <div class="chapter-inner wide">
+        <p class="chapter-tag">CAPÍTULO 04 · NUESTRAS PELÍCULAS</p>
+        <h2>Dos historias<br><em>que nos representan.</em></h2>
+        <p class="chapter-intro">La que tú amas y la que siempre me recuerda a ti.</p>
+
+        <div class="movie-panels">
+          <article class="movie-panel book-life">
+            <div class="movie-poster">
+              <img src="./assets/peliculas/el-libro-de-la-vida.jpeg" alt="Ilustración romántica de El libro de la vida" loading="lazy">
+            </div>
+            <div class="movie-body">
+              <span class="movie-badge">PELÍCULA FAVORITA DE DANY</span>
+              <h3>El libro de la vida</h3>
+              <p>Me gusta mucho que esta sea tu película favorita, porque me recuerda al regalito que te hice inspirado en ella. Además, tiene una canción muy bonita que me hace pensar en ti y que siento que nos conecta de una manera especial.</p>
+            </div>
+          </article>
+
+          <article class="movie-panel wall-e">
+            <div class="movie-poster">
+              <img src="./assets/peliculas/walle.png" alt="Ilustración de WALL·E y EVE bajo la luna" loading="lazy">
+            </div>
+            <div class="movie-body">
+              <span class="movie-badge">MI PELÍCULA FAVORITA</span>
+              <h3>WALL·E</h3>
+              <p>Me gusta WALL·E porque me recuerda que, sin importar en qué mundo estemos o lo complicado que sea estar juntos, yo siempre estaré ahí para ti.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="chapter-actions">
+          <button class="back-button" type="button" data-prev>← Volver</button>
+          <button class="next-button" type="button" data-next>Nuestra canción <span>♡</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 5: NUESTRA CANCIÓN -->
+    <section class="chapter music-chapter" data-chapter="4" aria-label="Nuestra canción">
+      <div class="chapter-inner">
+        <p class="chapter-tag">CAPÍTULO 05 · NUESTRA CANCIÓN</p>
+        <h2>Dale play a<br><em>este momentito.</em></h2>
+
+        <div class="music-card">
+          <div class="music-head">
+            <div class="vinyl" aria-hidden="true">
+              <div class="vinyl-center">♡</div>
+            </div>
+            <div class="track-info">
+              <span>UNA CANCIÓN PARA DANY</span>
+              <h3>Pruébame a ti</h3>
+              <p>Jósean Log</p>
+            </div>
+          </div>
+
+          <div id="spotifyEmbed" class="spotify-embed">
+            <iframe
+              class="spotify-frame"
+              src="https://open.spotify.com/embed/track/10rzSpg3kTFSr5e5tFy60A?utm_source=generator&amp;theme=0"
+              title="Reproductor de Pruébame a ti en Spotify"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy">
+            </iframe>
+          </div>
+
+          <p class="spotify-fallback">
+            Si no carga el reproductor aquí, puedes abrirla directamente en
+            <a href="https://open.spotify.com/track/10rzSpg3kTFSr5e5tFy60A" target="_blank" rel="noopener noreferrer">Spotify ↗</a>.
+          </p>
+        </div>
+
+        <div class="music-dedication">
+          <p>Esta canción me hace pensar en todo lo que todavía me queda por descubrir de ti, en ese amor tan sincero y lindo que quiero seguir construyendo contigo. Quiero conocer cada parte de ti, estar para ayudarte cuando te sientas mal y siempre intentar ser lo mejor para ti.</p>
+          <p>Me dan ganas de llenarte de miles de besos, sanar cualquier cosita que te haga daño y recordarte lo mucho que te amo. Eres la única persona con la que me he sentido así. No importa lo que haya vivido antes, porque contigo he encontrado algo que nunca había sentido. Para mí, eres la mejor y no cambiaría lo que tenemos por nada.</p>
+        </div>
+
+        <div class="chapter-actions">
+          <button class="back-button" type="button" data-prev>← Volver</button>
+          <button class="next-button" type="button" data-next>Carta final <span>♡</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPÍTULO 6: CARTA FINAL -->
+    <section class="chapter letter-chapter" data-chapter="5" aria-label="Carta final">
+      <div class="chapter-inner">
+        <p class="chapter-tag">CAPÍTULO 06 · CARTA FINAL</p>
+        <h2>Lo que siento por ti,<br><em>mi niña hermosa.</em></h2>
+
+        <figure class="character-frame letter-character">
+          <img src="./assets/personajes/pomp-navidad-fiesta.jpeg" alt="Pompompurin celebrando la Navidad con guirnaldas y pastel" loading="lazy">
+          <figcaption>Una Navidad más bonita contigo ♡</figcaption>
+        </figure>
+
+        <div class="envelope-stage">
+          <button class="letter-envelope" id="letterEnvelope" type="button" aria-label="Abrir sobre con la carta final">
+            <span class="letter-flap"></span>
+            <span class="letter-heart" aria-hidden="true">♡</span>
+            <span class="letter-to">Para mi Dany</span>
+          </button>
+          <button class="next-button letter-open" id="openLetter" type="button">Abrir mi carta <span>♡</span></button>
+        </div>
+
+        <article class="letter-paper" id="letterPaper" aria-hidden="true">
+          <div class="letter-heading">PARA TI, DANY · NAVIDAD 2026</div>
+          <div id="letterText" class="letter-text"></div>
+          <div class="letter-farewell" id="letterFarewell" hidden>
+            <div class="farewell-divider" aria-hidden="true">🎄 ✦ 🎄</div>
+            <p id="farewellText"></p>
+          </div>
+          <button class="reveal-all-btn" id="revealAll" type="button" hidden>Leer completa al instante</button>
+        </article>
+
+        <div class="surprise-card" id="finalWish" hidden>
+          <div class="surprise-sparkles" aria-hidden="true">✦ ❄ ♡ ❄ ✦</div>
+          <p>Gracias por recorrer este pequeño mundo que preparé para ti. Todo esto es para recordarte lo mucho que te amo. Feliz Navidad, mi niña hermosa.</p>
+        </div>
+
+        <div class="chapter-actions final-actions">
+          <button class="back-button" type="button" data-prev>← Volver</button>
+          <button class="restart-button" id="restart" type="button">Volver al inicio ↻</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="progress-dots" id="progressDots" aria-label="Navegación entre capítulos">
+    <button class="dot active" type="button" data-go="0" aria-label="Ir a Portada"></button>
+    <button class="dot" type="button" data-go="1" aria-label="Ir a Nuestra historia"></button>
+    <button class="dot" type="button" data-go="2" aria-label="Ir a Nuestros recuerdos"></button>
+    <button class="dot" type="button" data-go="3" aria-label="Ir a Nuestras películas"></button>
+    <button class="dot" type="button" data-go="4" aria-label="Ir a Nuestra canción"></button>
+    <button class="dot" type="button" data-go="5" aria-label="Ir a Carta final"></button>
+  </nav>
+
+  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <button id="closePhoto" type="button" aria-label="Cerrar foto">×</button>
+    <div class="modal-card">
+      <img id="modalImg" src="" alt="">
+      <h3 id="modalTitle"></h3>
+      <p id="modalCopy"></p>
+    </div>
+  </div>
+
+  <footer>Hecho con mucho amor, para Dany. <span>♡</span></footer>
+  <script src="./script.js"></script>
+</body>
+</html>
